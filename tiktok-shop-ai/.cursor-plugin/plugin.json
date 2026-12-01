@@ -1,0 +1,26 @@
+{
+  "name": "tiktok-shop-ai",
+  "displayName": "TikTok Shop AI",
+  "version": "0.1.0",
+  "description": "Faceless TikTok Shop affiliate workflow: pick fast-growing low-competition products, turn a product photo into a labelled AI video, and plan a daily posting pipeline.",
+  "author": {
+    "name": "malakipt123"
+  },
+  "license": "MIT",
+  "category": "productivity",
+  "keywords": [
+    "tiktok",
+    "tiktok-shop",
+    "affiliate",
+    "product-research",
+    "ai-video",
+    "ugc"
+  ],
+  "tags": [
+    "tiktok",
+    "ecommerce",
+    "ai-video",
+    "marketing"
+  ],
+  "skills": "./skills/"
+}

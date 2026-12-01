@@ -79,6 +79,11 @@
       "description": "Add Grok voice to an app: realtime speech-to-speech, speech-to-text dictation, text-to-speech read-aloud, and a log-driven fix loop for voice sessions."
     },
     {
+      "name": "tiktok-shop-ai",
+      "source": "tiktok-shop-ai",
+      "description": "Faceless TikTok Shop affiliate workflow: pick fast-growing low-competition products, turn a product photo into a labelled AI video, and plan a daily posting pipeline."
+    },
+    {
       "name": "advisor",
       "source": "advisor",
       "description": "Consult a stronger model before major decisions, when stuck, and before declaring done."
