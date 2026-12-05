@@ -1,0 +1,14 @@
+{
+  "name": "blender-3d-character",
+  "displayName": "Blender 3D Character",
+  "version": "0.1.0",
+  "description": "Build a 3D character in Blender from a single drawing: agent-driven modelling through a Blender MCP server, cloth, retopology, multi-angle renders and a silhouette score against the drawing.",
+  "author": {
+    "name": "malakipt123"
+  },
+  "license": "MIT",
+  "category": "developer-tools",
+  "keywords": ["blender", "3d", "character", "mcp", "python", "silhouette", "retopology"],
+  "tags": ["blender", "3d", "mcp", "developer-tools"],
+  "skills": "./skills/"
+}

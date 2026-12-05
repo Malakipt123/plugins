@@ -84,6 +84,11 @@
       "description": "Faceless TikTok Shop affiliate workflow: pick fast-growing low-competition products, turn a product photo into a labelled AI video, and plan a daily posting pipeline."
     },
     {
+      "name": "blender-3d-character",
+      "source": "blender-3d-character",
+      "description": "Build a 3D character in Blender from a single drawing: agent-driven modelling through a Blender MCP server, cloth, retopology, multi-angle renders and a silhouette score against the drawing."
+    },
+    {
       "name": "advisor",
       "source": "advisor",
       "description": "Consult a stronger model before major decisions, when stuck, and before declaring done."

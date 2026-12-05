@@ -22,6 +22,7 @@ Official Cursor plugins for popular developer tools, frameworks, and SaaS produc
 | `advisor` | [Advisor](advisor/) | Cursor | Developer Tools | Consult a stronger model before major decisions, when stuck, and before declaring done. |
 | `grok-voice` | [Grok Voice](grok-voice/) | Eric Zakariasson | Developer Tools | Add Grok voice to an app: realtime speech-to-speech, speech-to-text dictation, text-to-speech read-aloud, and a log-driven fix loop for voice sessions. |
 | `tiktok-shop-ai` | [TikTok Shop AI](tiktok-shop-ai/) | malakipt123 | Productivity | Faceless TikTok Shop affiliate workflow: pick fast-growing low-competition products, turn a product photo into a labelled AI video, and plan a daily posting pipeline. |
+| `blender-3d-character` | [Blender 3D Character](blender-3d-character/) | malakipt123 | Developer Tools | Build a 3D character in Blender from a single drawing: agent-driven modelling through a Blender MCP server, cloth, retopology, multi-angle renders and a silhouette score against the drawing. |
 | `gmail` | [Gmail](third_party/gmail/) | Cursor | Productivity | Search, read, draft, and manage email. |
 | `google-drive` | [Google Drive](third_party/google-drive/) | Cursor | Productivity | Search, read, create, and share files. |
 | `google-calendar` | [Google Calendar](third_party/google-calendar/) | Cursor | Productivity | Search events and schedule meetings. |
